@@ -1,4 +1,4 @@
 def welcome():
-    print("Welcome to Git Branching Workflow!")
+    print("Welcome to Software Engineering!")
 
 welcome()
