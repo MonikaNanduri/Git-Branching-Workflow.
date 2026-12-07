@@ -1,5 +1,5 @@
 def welcome():
-    print("Welcome to Git Branching Workflow!")
+    print("Welcome to My First Git Project!")
     print("This is my first feature branch.")
 
 welcome()
